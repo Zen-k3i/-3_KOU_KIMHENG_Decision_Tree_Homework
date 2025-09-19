@@ -1,0 +1,76 @@
+Observation,Analytical,Creative,Scientific,Teamwork,Numbers,Logical,Helping,WorkingAlone,Writing,Leadership,PublicSpeaking,Languages,HandsOn,DetailOriented,ExploringIdeas,Structured,Technology,Outdoor,Pressure,Debate,Major
+1,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,yes,no,yes,yes,no,no,yes,yes,Computer Science
+2,no,yes,no,yes,no,no,yes,no,yes,no,yes,yes,no,no,no,yes,no,yes,no,no,Arts
+3,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,no,yes,yes,no,yes,yes,Engineering
+4,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,no,yes,no,yes,yes,no,no,Business
+5,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,yes,no,yes,yes,Business
+6,yes,no,yes,no,yes,yes,no,yes,no,no,no,no,yes,no,no,yes,no,yes,no,no,Computer Science
+7,no,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,Arts
+8,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes,no,yes,no,yes,yes,Engineering
+9,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,Business
+10,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,yes,yes,Business
+11,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,yes,no,yes,no,no,no,yes,yes,Computer Science
+12,no,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,yes,no,no,Arts
+13,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,no,no,no,yes,no,yes,yes,Engineering
+14,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,Business
+15,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,yes,yes,Business
+16,yes,no,yes,no,yes,yes,no,yes,no,no,no,no,yes,no,yes,no,no,no,yes,yes,Computer Science
+17,no,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,Arts
+18,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes,no,yes,no,yes,yes,Engineering
+19,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,Business
+20,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,yes,yes,Business
+21,yes,no,yes,no,yes,yes,no,yes,no,yes,no,no,yes,no,yes,no,no,no,yes,yes,Computer Science
+22,no,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,yes,no,no,Arts
+23,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,no,no,no,yes,no,yes,yes,Engineering
+24,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,Business
+25,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,yes,yes,Business
+26,yes,no,yes,no,yes,yes,no,yes,no,no,no,no,yes,no,yes,no,no,no,yes,yes,Computer Science
+27,no,yes,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,Arts
+28,yes,no,yes,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes,no,yes,no,yes,yes,Engineering
+29,no,yes,no,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,yes,no,no,Business
+30,yes,yes,no,yes,yes,no,no,no,yes,yes,no,no,no,yes,no,no,no,no,yes,yes,Business
+31,no,no,no,yes,yes,yes,yes,no,yes,no,yes,no,yes,yes,no,no,no,yes,no,yes,Computer Science
+32,no,no,no,no,no,yes,yes,no,yes,yes,yes,no,yes,yes,no,yes,no,yes,yes,yes,Engineering
+33,yes,yes,no,yes,no,no,no,yes,yes,no,no,no,yes,yes,yes,yes,no,yes,yes,no,Business
+34,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,yes,yes,yes,no,no,yes,yes,no,yes,Computer Science
+35,yes,yes,no,no,yes,yes,no,yes,no,no,yes,yes,yes,yes,yes,no,no,no,no,no,Arts
+36,yes,no,no,yes,no,yes,no,no,no,no,no,no,yes,no,yes,no,no,no,yes,no,Computer Science
+37,no,yes,yes,yes,no,yes,yes,no,no,yes,no,yes,yes,no,no,no,yes,no,yes,no,Arts
+38,yes,no,no,no,no,no,no,yes,yes,yes,no,no,no,yes,yes,no,no,yes,no,no,Arts
+39,yes,yes,no,no,yes,no,yes,no,yes,yes,no,yes,yes,yes,yes,no,no,yes,yes,no,Business
+40,no,yes,yes,no,yes,yes,yes,no,yes,yes,no,yes,yes,no,no,yes,yes,yes,no,yes,Engineering
+41,no,no,yes,no,yes,yes,no,yes,yes,no,yes,yes,yes,no,no,yes,no,yes,yes,no,Business
+42,no,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no,no,no,yes,no,no,no,Computer Science
+43,no,yes,yes,no,no,yes,no,no,no,yes,no,no,no,yes,no,yes,no,no,no,no,Business
+44,no,no,no,no,no,yes,no,no,yes,yes,no,no,no,yes,yes,no,yes,no,no,yes,Computer Science
+45,no,no,no,yes,yes,no,yes,no,no,yes,no,no,yes,no,yes,yes,no,yes,yes,yes,Computer Science
+46,yes,no,yes,no,no,no,no,yes,yes,yes,no,yes,no,no,no,yes,yes,no,no,no,Arts
+47,no,no,yes,no,no,no,no,yes,yes,no,no,yes,yes,no,no,yes,no,yes,no,no,Arts
+48,no,yes,yes,no,yes,no,no,no,no,no,yes,no,no,yes,no,no,yes,no,no,no,Business
+49,yes,no,yes,yes,yes,no,yes,no,yes,yes,no,yes,no,no,yes,no,yes,no,no,yes,Engineering
+50,no,no,no,no,no,no,no,no,no,no,no,yes,no,yes,yes,yes,yes,no,yes,yes,Business
+51,yes,no,yes,yes,no,no,yes,yes,yes,yes,yes,no,yes,no,no,no,no,no,yes,yes,Business
+52,no,no,no,no,no,yes,yes,no,no,yes,yes,yes,no,yes,no,yes,no,no,no,no,Computer Science
+53,no,yes,no,yes,yes,yes,no,no,no,yes,yes,yes,yes,no,no,no,no,yes,yes,yes,Engineering
+54,yes,no,no,no,no,yes,no,no,yes,no,no,no,no,yes,yes,no,no,yes,no,no,Business
+55,no,no,no,yes,yes,yes,yes,no,yes,no,no,no,yes,no,no,yes,yes,no,no,no,Computer Science
+56,no,no,no,no,yes,no,no,no,no,yes,yes,yes,yes,no,yes,yes,no,yes,yes,no,Engineering
+57,yes,no,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,yes,no,no,yes,yes,yes,no,Arts
+58,yes,yes,no,yes,no,yes,yes,yes,yes,yes,no,yes,no,yes,yes,yes,no,yes,yes,yes,Engineering
+59,no,no,yes,no,yes,yes,no,yes,yes,no,yes,no,yes,yes,yes,no,no,yes,yes,no,Business
+60,no,yes,yes,no,yes,no,yes,yes,no,no,yes,yes,yes,no,yes,yes,yes,no,yes,no,Business
+61,yes,no,no,yes,yes,no,no,no,yes,no,yes,no,no,yes,no,no,no,no,yes,yes,Business
+62,yes,no,no,yes,no,yes,no,yes,no,yes,no,no,yes,no,yes,yes,no,yes,yes,yes,Computer Science
+63,no,yes,no,yes,no,no,yes,no,no,no,yes,no,no,yes,yes,no,yes,yes,yes,yes,Engineering
+64,no,no,yes,no,no,no,yes,yes,yes,no,yes,yes,no,no,yes,yes,no,yes,no,no,Business
+65,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,yes,no,yes,yes,no,no,no,Engineering
+66,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes,no,yes,yes,no,yes,yes,yes,yes,Computer Science
+67,yes,no,no,yes,no,yes,yes,yes,no,no,no,yes,yes,no,yes,yes,no,no,yes,no,Business
+68,no,no,no,yes,no,yes,yes,no,no,yes,no,no,no,no,no,no,no,no,no,no,Business
+69,yes,no,yes,yes,no,no,no,yes,yes,no,no,yes,yes,yes,no,no,yes,no,yes,no,Computer Science
+70,yes,yes,no,yes,yes,yes,yes,no,no,yes,no,yes,no,yes,yes,yes,no,yes,yes,yes,Engineering
+71,no,yes,yes,no,no,no,no,no,yes,yes,no,yes,no,yes,no,no,yes,no,no,yes,Arts
+72,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no,no,yes,no,Arts
+73,no,yes,yes,no,no,yes,no,no,yes,no,yes,yes,yes,yes,yes,no,no,no,no,no,Arts
+74,no,no,no,yes,yes,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,no,yes,Arts
+75,yes,no,no,no,yes,no,no,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,Business
